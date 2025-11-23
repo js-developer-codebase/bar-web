@@ -24,7 +24,7 @@ Welcome to **DAIQUIRI**, a modern, interactive cocktail bar website built to sho
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/js-developer-codebase/daiquiri.git
+https://github.com/js-developer-codebase/bar-web.git
 
 ```
 
