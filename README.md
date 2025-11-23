@@ -3,7 +3,10 @@
 Welcome to **DAIQUIRI**, a modern, interactive cocktail bar website built to showcase my front-end development skills. This project demonstrates my expertise in React, Vite, TailwindCSS, and GSAP animations.
 
 ## Demo
-[Add your live demo link here if available]
+[cocktail bar web](https://cocktailbarweb.netlify.app/)
+
+```https://cocktailbarweb.netlify.app/```
+
 
 ## Features
 
